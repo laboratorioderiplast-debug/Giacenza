@@ -1,0 +1,129 @@
+/* ============================================================
+   Modulo scansione materiale · tema colorato coerente
+   ============================================================ */
+
+.heading-actions { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+.scan-dialog { width: min(620px, calc(100% - 24px)); max-height: 90dvh; overflow: auto; border: 0; padding: 24px; }
+.scan-dialog .modal-hint { line-height: 1.6; }
+
+.scan-photo {
+  width: 100%;
+  padding: 16px !important;
+  margin: 4px 0 10px;
+  background: linear-gradient(135deg, #14B8A6, #0f766e) !important;
+  color: #fff !important;
+  border: 0 !important;
+  box-shadow: 0 6px 20px rgba(20, 184, 166, .32);
+}
+.scan-photo:hover { filter: brightness(1.05); }
+
+.scan-status {
+  font-size: 11px;
+  color: #4b5a52;
+  min-height: 19px;
+  margin: 10px 0 14px;
+  padding: 8px 12px;
+  background: #f1f7f2;
+  border-radius: 8px;
+  border-left: 3px solid var(--emerald);
+}
+.scan-output { border-top: 1px solid var(--line); padding-top: 14px; }
+
+.ocr-read {
+  padding: 12px 14px;
+  border: 1px solid #dde6df;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #fbfdfb, #f1f7f2);
+  margin-bottom: 12px;
+  border-left: 3px solid var(--emerald);
+}
+.ocr-read small, .match-heading small {
+  display: block; font-size: 9px; letter-spacing: .8px;
+  font-weight: 800; color: var(--emerald-ink); margin-bottom: 5px;
+  text-transform: uppercase;
+}
+.ocr-read p {
+  font: 500 11px 'JetBrains Mono', monospace;
+  line-height: 1.45; color: var(--slate-ink);
+  white-space: pre-wrap; margin: 0; max-height: 90px; overflow: auto;
+}
+
+.candidate-title {
+  font-size: 10px; font-weight: 800;
+  color: var(--violet-ink); margin: 12px 0 6px;
+  text-transform: uppercase; letter-spacing: .5px;
+}
+.candidate-button {
+  width: 100%; padding: 11px 13px;
+  margin: 5px 0;
+  border: 1px solid #dde6df; border-radius: 9px;
+  background: #fff;
+  display: flex; align-items: center; justify-content: space-between;
+  text-align: left;
+  color: #1f4631;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.candidate-button:hover { background: var(--emerald-soft); border-color: var(--emerald); }
+.candidate-button strong, .candidate-button small { display: block; }
+.candidate-button strong { font-size: 12px; color: var(--emerald-ink); }
+.candidate-button small { font-size: 9px; color: var(--slate-ink); margin-top: 3px; }
+.candidate-button > span:last-child { font-size: 10px; font-weight: 700; color: var(--emerald); }
+
+.scan-match {
+  margin-top: 12px;
+  border: 1px solid #bbf7d0; border-radius: 10px;
+  background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+  padding: 14px;
+  position: relative;
+  overflow: hidden;
+}
+.scan-match::before {
+  content: ''; position: absolute; top: 0; right: 0;
+  width: 100px; height: 100px;
+  background: radial-gradient(circle, var(--emerald) 0%, transparent 70%);
+  opacity: .25;
+  border-radius: 50%;
+  transform: translate(40%, -40%);
+}
+.match-heading { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+.match-heading strong { display: block; font: 700 16px Manrope; color: var(--emerald-ink); }
+.match-heading > div > span { display: block; font-size: 10px; color: var(--slate-ink); margin-top: 4px; }
+.match-heading .button { font-size: 10px; padding: 8px 12px; }
+
+.scan-counts {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 10px;
+  align-items: end;
+  margin-top: 16px;
+}
+.scan-counts label {
+  font-size: 10px; font-weight: 800;
+  color: var(--emerald-ink);
+  text-transform: uppercase; letter-spacing: .5px;
+  display: flex; flex-direction: column; gap: 5px;
+}
+.scan-counts input {
+  min-width: 0; width: 100%; padding: 10px 12px;
+  border: 1px solid #dde6df; border-radius: 8px;
+  font: 12px 'DM Sans';
+  background: #fff;
+  text-align: right;
+  outline: none;
+}
+.scan-counts input:focus {
+  border-color: var(--emerald);
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, .18);
+}
+.scan-counts .button { height: 38px; }
+
+.scan-dialog .hidden { display: none !important; }
+
+@media (max-width: 640px) {
+  .heading-actions { align-items: flex-end; flex-direction: column; gap: 6px; }
+  .heading-actions .button { width: 100%; }
+  .scan-dialog { width: calc(100% - 16px); max-height: 94dvh; padding: 18px; }
+  .scan-counts { grid-template-columns: 1fr 1fr; }
+  .scan-counts .button { grid-column: span 2; }
+}

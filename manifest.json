@@ -1,0 +1,11 @@
+{
+  "name": "Giacenze Magazzino",
+  "short_name": "Giacenze",
+  "description": "Rilevazione offline delle giacenze di magazzino",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f5",
+  "theme_color": "#163d32",
+  "lang": "it",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

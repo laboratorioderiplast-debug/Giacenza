@@ -1,0 +1,6 @@
+fastapi>=0.115
+uvicorn>=0.30
+pyodbc>=5.1
+python-dotenv>=1.0
+openpyxl>=3.1
+python-multipart>=0.0.9

@@ -1,0 +1,615 @@
+[
+  {
+    "id": "id-mx4j8oiu-wjcvj3ntjiq-zad5fx5ihoc",
+    "at": "2026-12-01T10:06:49.638Z",
+    "note": "Conteggio rapido",
+    "rows": [
+      {
+        "code": "60005CL",
+        "description": "MASTER Cleaning Agent 60005 ULTRABATCH",
+        "producer": "",
+        "pallets": 2,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "80070",
+        "description": "PEBOlen 80070 HDPE BLACK",
+        "producer": "",
+        "pallets": 61,
+        "sacks": null,
+        "siloKg": 27776,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "80075",
+        "description": "PEBOlen 80075 HDPE BLACK",
+        "producer": "",
+        "pallets": 38,
+        "sacks": null,
+        "siloKg": 23000,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "80100",
+        "description": "PEBOlen 80100",
+        "producer": "",
+        "pallets": 8,
+        "sacks": null,
+        "siloKg": 18258,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "CRP100SBLUE",
+        "description": "HOSTALEN CRP100 S BLUE",
+        "producer": "",
+        "pallets": 1,
+        "sacks": 93,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "CRP100SBROWN",
+        "description": "HOSTALEN CRP100 S BROWN",
+        "producer": "",
+        "pallets": 1,
+        "sacks": 16,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "CRP100SRED",
+        "description": "HOSTALEN CRP100 S RED",
+        "producer": "",
+        "pallets": null,
+        "sacks": 32,
+        "siloKg": null
+      },
+      {
+        "code": "H09",
+        "description": "HOSTALEN CRP100 BLUE",
+        "producer": "",
+        "pallets": 24,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "H10",
+        "description": "HOSTALEN CRP100 BLACK",
+        "producer": "",
+        "pallets": null,
+        "sacks": null,
+        "siloKg": 3875
+      },
+      {
+        "code": "H13",
+        "description": "HOSTALEN GM5010T3",
+        "producer": "",
+        "pallets": null,
+        "sacks": null,
+        "siloKg": 26858
+      },
+      {
+        "code": "H17",
+        "description": "HOSTALEN CRP100 RESIST",
+        "producer": "",
+        "pallets": 13,
+        "sacks": null,
+        "siloKg": 27125,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "N16",
+        "description": "BORSAFE HE3490-LS / SVEZIA",
+        "producer": "",
+        "pallets": 81,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "N35",
+        "description": "BORSAFE HE3490-LS-HP AUSTRIA",
+        "producer": "",
+        "pallets": 36,
+        "sacks": 43,
+        "siloKg": 34075,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "P6006AD",
+        "description": "SABIC P6006AD (PE112)",
+        "producer": "",
+        "pallets": 41,
+        "sacks": null,
+        "siloKg": 10100,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "P600BL",
+        "description": "P600 BL",
+        "producer": "",
+        "pallets": 25,
+        "sacks": null,
+        "siloKg": 25294,
+        "palletKgEach": 1000
+      },
+      {
+        "code": "PEADBM",
+        "description": "PEAD GRANULATO BIEMME",
+        "producer": "",
+        "pallets": 68,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "T10",
+        "description": "TASNEE PE100 BLACK",
+        "producer": "",
+        "pallets": 442,
+        "sacks": null,
+        "siloKg": 63081,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "V02",
+        "description": "VESTOLEN A 6060 R",
+        "producer": "",
+        "pallets": 19,
+        "sacks": 55,
+        "siloKg": null,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "MGRCHIMAR",
+        "description": "MASTER VERDE CHIMAR",
+        "producer": "",
+        "pallets": 1,
+        "sacks": 0,
+        "siloKg": 0,
+        "palletKgEach": 1250
+      }
+    ],
+    "siloCapturedAt": "2026-12-01T08:00:01.855",
+    "siloSourceName": "giacenzesili_20261201_080001855.bmp",
+    "siloUnassigned": [
+      {
+        "id": "S6-L3",
+        "silo": "S6",
+        "level": 3,
+        "code": null,
+        "quantityKg": 12375
+      },
+      {
+        "id": "S12-L1",
+        "silo": "S12",
+        "level": 1,
+        "code": "02",
+        "quantityKg": 12004
+      }
+    ],
+    "resetStock": true,
+    "updatedAt": "2026-12-01T11:06:46.226Z"
+  },
+  {
+    "id": "id-mxd5c1aj-mg1aqmhmsq-jvg5vyhfko",
+    "at": "2026-12-07T10:47:27.115Z",
+    "updatedAt": "2026-12-09T10:36:57.996Z",
+    "note": "Conteggio rapido",
+    "resetStock": true,
+    "rows": [
+      {
+        "code": "60005CL",
+        "description": "MASTER Cleaning Agent 60005 ULTRABATCH",
+        "producer": "",
+        "pallets": null,
+        "sacks": 1,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "80070",
+        "description": "PEBOlen 80070 HDPE BLACK",
+        "producer": "",
+        "pallets": 61,
+        "sacks": 1,
+        "siloKg": 26250,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "80075",
+        "description": "PEBOlen 80075 HDPE BLACK",
+        "producer": "",
+        "pallets": 44,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "80100",
+        "description": "PEBOlen 80100",
+        "producer": "",
+        "pallets": null,
+        "sacks": null,
+        "siloKg": 27500,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "A6060RF",
+        "description": "VESTOLEN A 6060 R FUORI NORMA",
+        "producer": "",
+        "pallets": 0,
+        "sacks": 0,
+        "siloKg": null,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "CRP100SBLUE",
+        "description": "HOSTALEN CRP100 S BLUE",
+        "producer": "",
+        "pallets": 1,
+        "sacks": 41,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "CRP100SBROWN",
+        "description": "HOSTALEN CRP100 S BROWN",
+        "producer": "",
+        "pallets": 1,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "CRP100SRED",
+        "description": "HOSTALEN CRP100 S RED",
+        "producer": "",
+        "pallets": null,
+        "sacks": 27,
+        "siloKg": null,
+        "palletKgEach": null
+      },
+      {
+        "code": "H09",
+        "description": "HOSTALEN CRP100 BLUE",
+        "producer": "",
+        "pallets": 22,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "H10",
+        "description": "HOSTALEN CRP100 BLACK",
+        "producer": "",
+        "pallets": null,
+        "sacks": null,
+        "siloKg": 3875,
+        "palletKgEach": null
+      },
+      {
+        "code": "H13",
+        "description": "HOSTALEN GM5010T3",
+        "producer": "",
+        "pallets": null,
+        "sacks": null,
+        "siloKg": 26625,
+        "palletKgEach": null
+      },
+      {
+        "code": "MBLCLARIANT",
+        "description": "MASTER BLU CLARIANT PE53080937 REMAFIN",
+        "producer": "",
+        "pallets": null,
+        "sacks": null,
+        "siloKg": 14,
+        "palletKgEach": null
+      },
+      {
+        "code": "MGRCHIMAR",
+        "description": "MASTER VERDE CHIMAR",
+        "producer": "",
+        "pallets": 1,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "N16",
+        "description": "BORSAFE HE3490-LS / SVEZIA",
+        "producer": "",
+        "pallets": 78,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "N35",
+        "description": "BORSAFE HE3490-LS-HP AUSTRIA",
+        "producer": "",
+        "pallets": 24,
+        "sacks": 43,
+        "siloKg": 41040,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "P600BL",
+        "description": "P600 BL",
+        "producer": "",
+        "pallets": 27,
+        "sacks": null,
+        "siloKg": 17000,
+        "palletKgEach": 1000
+      },
+      {
+        "code": "PEADBM",
+        "description": "PEAD GRANULATO BIEMME",
+        "producer": "",
+        "pallets": 72,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "T10",
+        "description": "TASNEE PE100 BLACK",
+        "producer": "",
+        "pallets": 374,
+        "sacks": null,
+        "siloKg": 52250,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "V02",
+        "description": "VESTOLEN A 6060 R",
+        "producer": "",
+        "pallets": 19,
+        "sacks": 57,
+        "siloKg": null,
+        "palletKgEach": 1375
+      }
+    ],
+    "siloCapturedAt": "2026-12-07T08:00:01.345",
+    "siloSourceName": "giacenzesili_20261207_080001345.bmp",
+    "siloUnassigned": [
+      {
+        "id": "S4-L1",
+        "silo": "S4",
+        "level": 1,
+        "code": "5",
+        "quantityKg": 15773
+      }
+    ]
+  },
+  {
+    "id": "id-mxn2iwtq-pb53aob6n5-xplc0lp3dxc",
+    "at": "2026-12-14T09:26:30.830Z",
+    "updatedAt": "2026-12-14T09:26:30.830Z",
+    "note": "Conteggio rapido",
+    "resetStock": true,
+    "rows": [
+      {
+        "code": "60005CL",
+        "description": "MASTER Cleaning Agent 60005 ULTRABATCH",
+        "producer": "",
+        "pallets": null,
+        "sacks": 1,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "80070",
+        "description": "PEBOlen 80070 HDPE BLACK",
+        "producer": "",
+        "pallets": 82,
+        "sacks": null,
+        "siloKg": 28750,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "80075",
+        "description": "PEBOlen 80075 HDPE BLACK",
+        "producer": "",
+        "pallets": 32,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "80100",
+        "description": "PEBOlen 80100",
+        "producer": "",
+        "pallets": 1,
+        "sacks": null,
+        "siloKg": 25000,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "CRP100SBLUE",
+        "description": "HOSTALEN CRP100 S BLUE",
+        "producer": "",
+        "pallets": 2,
+        "sacks": 43,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "CRP100SBROWN",
+        "description": "HOSTALEN CRP100 S BROWN",
+        "producer": "",
+        "pallets": 1,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "CRP100SRED",
+        "description": "HOSTALEN CRP100 S RED",
+        "producer": "",
+        "pallets": null,
+        "sacks": 21,
+        "siloKg": null,
+        "palletKgEach": null
+      },
+      {
+        "code": "H09",
+        "description": "HOSTALEN CRP100 BLUE",
+        "producer": "",
+        "pallets": 20,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "H10",
+        "description": "HOSTALEN CRP100 BLACK",
+        "producer": "",
+        "pallets": null,
+        "sacks": null,
+        "siloKg": 17970,
+        "palletKgEach": null
+      },
+      {
+        "code": "H13",
+        "description": "HOSTALEN GM5010T3",
+        "producer": "",
+        "pallets": null,
+        "sacks": null,
+        "siloKg": 4375,
+        "palletKgEach": null
+      },
+      {
+        "code": "H17",
+        "description": "HOSTALEN CRP100 RESIST",
+        "producer": "",
+        "pallets": 29,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "MBLCLARIANT",
+        "description": "MASTER BLU CLARIANT PE53080937 REMAFIN",
+        "producer": "",
+        "pallets": null,
+        "sacks": 46,
+        "siloKg": null,
+        "palletKgEach": null
+      },
+      {
+        "code": "MBRCHIMAR",
+        "description": "MASTER BROWN CHIMAR",
+        "producer": "",
+        "pallets": null,
+        "sacks": 4,
+        "siloKg": null,
+        "palletKgEach": null
+      },
+      {
+        "code": "MGRCHIMAR",
+        "description": "MASTER VERDE CHIMAR",
+        "producer": "",
+        "pallets": 1,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "N23",
+        "description": "BORSAFE HE3490-LS / AUSTRIA",
+        "producer": "",
+        "pallets": 78,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "N35",
+        "description": "BORSAFE HE3490-LS-HP AUSTRIA",
+        "producer": "",
+        "pallets": 15,
+        "sacks": null,
+        "siloKg": 16500,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "P6006AD",
+        "description": "SABIC P6006AD (PE112)",
+        "producer": "",
+        "pallets": 2,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1500
+      },
+      {
+        "code": "P600BL",
+        "description": "P600 BL",
+        "producer": "",
+        "pallets": 29,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1000
+      },
+      {
+        "code": "PBH-ZN-637-NAT",
+        "description": "MASTER 10% DI STEARATO DI ZINCO PBH ZN637",
+        "producer": "",
+        "pallets": null,
+        "sacks": 43,
+        "siloKg": null,
+        "palletKgEach": null
+      },
+      {
+        "code": "PEADBM",
+        "description": "PEAD GRANULATO BIEMME",
+        "producer": "",
+        "pallets": 79,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1250
+      },
+      {
+        "code": "T10",
+        "description": "TASNEE PE100 BLACK",
+        "producer": "",
+        "pallets": 299,
+        "sacks": null,
+        "siloKg": 63111,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "V02",
+        "description": "VESTOLEN A 6060 R",
+        "producer": "",
+        "pallets": 19,
+        "sacks": 55,
+        "siloKg": null,
+        "palletKgEach": 1375
+      },
+      {
+        "code": "XRC20B",
+        "description": "TOTAL POLIETILENE HDPE RC XRC20B",
+        "producer": "",
+        "pallets": 18,
+        "sacks": null,
+        "siloKg": null,
+        "palletKgEach": 1375
+      }
+    ],
+    "siloCapturedAt": "2026-12-14T08:00:01.673",
+    "siloSourceName": "giacenzesili_20261214_080001673.bmp",
+    "siloUnassigned": [
+      {
+        "id": "S6-L3",
+        "silo": "S6",
+        "level": 3,
+        "code": null,
+        "quantityKg": 9290
+      }
+    ]
+  }
+]
